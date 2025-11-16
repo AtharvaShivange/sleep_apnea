@@ -1,0 +1,11 @@
+streamlit
+librosa
+numpy
+pandas
+matplotlib
+joblib
+soundfile
+scipy
+scikit-learn
+xgboost
+sounddevice
